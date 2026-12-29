@@ -83,11 +83,6 @@ function CentralCore() {
           opacity={0.85}
         />
       </mesh>
-      {/* Outer ring */}
-      <mesh rotation={[Math.PI / 2, 0, 0]} scale={2.2}>
-        <torusGeometry args={[1, 0.02, 16, 100]} />
-        <meshBasicMaterial color="#22d3ee" transparent opacity={0.3} />
-      </mesh>
     </Float>
   )
 }
