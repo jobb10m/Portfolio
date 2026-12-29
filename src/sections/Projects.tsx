@@ -42,6 +42,26 @@ const projects = [
     demo: null,
     accent: 'from-violet-500/20 to-purple-500/10',
   },
+  {
+    id: 3,
+    name: 'Procurement System',
+    tag: 'Full-Stack',
+    description:
+      'A full-stack procurement management system that manages a company’s purchasing and stock from request to delivery.',
+    longDescription:
+      'A full-stack procurement management system built to run a company’s purchasing and stock operations from request to delivery. The React and Material UI frontend is backed by a Node.js/Express API and a PostgreSQL database managed with Drizzle ORM. Beyond procurement, it handles material requests, inventory and warehouse management, goods receiving and returns, and delivery inspection in one connected workflow.',
+    tech: ['React', 'Material UI', 'Node.js', 'Express.js', 'PostgreSQL', 'Drizzle ORM', 'TypeScript', 'JavaScript', 'SQL', 'HTML', 'CSS'],
+    features: [
+      'Procurement workflow from request to delivery',
+      'Material requests management',
+      'Inventory and warehouse management',
+      'Goods receiving and returns',
+      'Delivery inspection records',
+    ],
+    github: '#',
+    demo: null,
+    accent: 'from-cyan-500/20 to-blue-500/10',
+  },
 ]
 
 export default function Projects() {
